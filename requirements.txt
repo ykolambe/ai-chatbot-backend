@@ -1,5 +1,15 @@
+# FastAPI service (main.py, bedrock.py)
 fastapi
 uvicorn
 boto3
 pydantic
+starlette
 
+# Standalone script scrapper.py. The API does not import it.
+# Distribution names differ from the import names:
+#   faiss -> faiss-cpu, fitz -> PyMuPDF, bs4 -> beautifulsoup4
+faiss-cpu
+numpy
+PyMuPDF
+selenium
+beautifulsoup4
